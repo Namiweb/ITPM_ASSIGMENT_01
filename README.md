@@ -198,7 +198,7 @@ npm --version   # v6+
 
 ```bash
 # Clone/download project
-cd singlish-translator-testing-IT23818248
+cd https://github.com/Namiweb/ITPM_ASSIGMENT_01.git
 
 # Install dependencies
 npm install
